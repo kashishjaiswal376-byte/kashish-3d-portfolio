@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --midnight: #05070f;
+    --navy: #0b1124;
+    --gold: #d4af37;
+    --chrome: #d8dee9;
+    --ivory: #faf6ef;
+    --sunset: #ff6b35;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #05070f;
+    color: #faf6ef;
+    overflow-x: hidden;
+  }
+
+  h1, h2, .font-display {
+    font-family: 'Cinzel', serif;
+  }
+
+  code, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+.celestial-glass {
+  background: linear-gradient(145deg, rgba(15, 23, 46, 0.65), rgba(7, 10, 22, 0.85));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.celestial-glass:hover {
+  border-color: rgba(212, 175, 55, 0.55);
+  box-shadow: 0 25px 60px rgba(212, 175, 55, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #faf6ef 0%, #f3d27a 40%, #d4af37 70%, #ff6b35 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.celestial-glass {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.celestial-glass:hover {
+  transform: translateY(-6px);
+}
