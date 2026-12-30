@@ -37,7 +37,7 @@ export default function ProjectsContactSection({ onSelectProject }: { onSelectPr
 
   return (
     <>
-      <section id="projects" className="reveal-section py-24 bg-[#0b1124]/40 border-y border-[#d4af37]/15">
+      <section id="projects" className="reveal-section py-12 lg:py-20 bg-[#0b1124]/40 border-y border-[#d4af37]/15">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-wrap justify-between items-end gap-4 mb-10">
             <h2 className="font-display text-3xl md:text-4xl font-bold text-[#faf6ef]">Featured Projects</h2>
@@ -86,7 +86,7 @@ export default function ProjectsContactSection({ onSelectProject }: { onSelectPr
         </div>
       </section>
 
-      <section id="experience" className="reveal-section py-24 max-w-5xl mx-auto px-6 space-y-5">
+      <section id="experience" className="reveal-section py-12 lg:py-20 max-w-5xl mx-auto px-6 space-y-5">
         <h2 className="font-display text-3xl md:text-4xl font-bold text-center mb-10">Experience & Milestones</h2>
         {experience.map((e, i) => (
           <div key={i} className="celestial-glass rounded-3xl p-6">
@@ -98,7 +98,7 @@ export default function ProjectsContactSection({ onSelectProject }: { onSelectPr
         ))}
       </section>
 
-      <section id="schedule" className="reveal-section py-24 bg-[#0b1124]/40 border-y border-[#d4af37]/15">
+      <section id="schedule" className="reveal-section py-12 lg:py-20 bg-[#0b1124]/40 border-y border-[#d4af37]/15">
         <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 space-y-3">
             <div className="flex justify-between items-center mb-4">
@@ -144,7 +144,7 @@ export default function ProjectsContactSection({ onSelectProject }: { onSelectPr
         </div>
       </section>
 
-            <section id="resume" className="reveal-section py-24 max-w-4xl mx-auto px-6">
+            <section id="resume" className="reveal-section py-12 lg:py-20 max-w-4xl mx-auto px-6">
         <div className="celestial-glass rounded-3xl p-10 text-center space-y-5">
           <h2 className="font-display text-3xl font-bold">Download My Resume</h2>
           <p className="text-sm text-[#d8dee9] max-w-lg mx-auto">
@@ -170,7 +170,7 @@ export default function ProjectsContactSection({ onSelectProject }: { onSelectPr
         </div>
       </section>
 
-      <section id="contact" className="reveal-section py-24 bg-[#0b1124]/40 border-t border-[#d4af37]/15">
+      <section id="contact" className="reveal-section py-12 lg:py-20 bg-[#0b1124]/40 border-t border-[#d4af37]/15">
         <div className="max-w-5xl mx-auto px-6 grid lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 space-y-4">
             <h2 className="font-display text-3xl font-bold">Let’s Connect</h2>

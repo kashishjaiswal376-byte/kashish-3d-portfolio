@@ -60,52 +60,50 @@ export default function App() {
           background: `radial-gradient(420px circle at ${cursor.x}px ${cursor.y}px, rgba(212, 175, 55, 0.09), transparent 75%)`,
         }}
       />
-
       <section
         id="hero"
-        className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-[radial-gradient(circle_at_75%_45%,rgba(255,107,53,0.14),rgba(11,17,36,0.7)_48%,#05070f_85%)]"
+        className="relative lg:min-h-screen flex flex-col lg:flex-row lg:items-center pt-16 lg:pt-24 pb-10 lg:pb-16 overflow-hidden bg-[radial-gradient(circle_at_50%_25%,rgba(255,107,53,0.16),rgba(11,17,36,0.7)_50%,#05070f_85%)]"
       >
         <Suspense fallback={null}>
           <CelestialCanvas />
         </Suspense>
-        <div className="max-w-7xl mx-auto px-6 w-full relative z-10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-6 w-full relative z-10 -mt-4 lg:mt-0">
           <motion.div
-            initial={{ opacity: 0, y: 32 }}
+            initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9 }}
-                    className="max-w-2xl mt-36 lg:mt-0 bg-[#05070f]/80 lg:bg-transparent backdrop-blur-md lg:backdrop-blur-none p-5 sm:p-6 lg:p-0 rounded-3xl border border-[#d4af37]/25 lg:border-none shadow-2xl lg:shadow-none"
-
+            transition={{ duration: 0.8 }}
+            className="max-w-2xl"
           >
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/35 text-[#f3d27a] text-xs font-semibold mb-5">
-              <Orbit className="w-4 h-4" /> IGDTUW • B.Tech ECE with Artificial Intelligence
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/35 text-[#f3d27a] text-[11px] sm:text-xs font-semibold mb-4">
+              <Orbit className="w-4 h-4 shrink-0" /> IGDTUW • B.Tech ECE with Artificial Intelligence
             </div>
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] gold-gradient-text mb-5">
+            <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.15] gold-gradient-text mb-4">
               {personal.headline}
             </h1>
-            <p className="text-base md:text-lg text-[#d8dee9] leading-relaxed mb-8 max-w-xl">
+            <p className="text-sm sm:text-base md:text-lg text-[#d8dee9] leading-relaxed mb-6 max-w-xl">
               {personal.tagline}
             </p>
-            <div className="flex flex-wrap gap-4 mb-8">
+            <div className="flex flex-wrap gap-3 mb-5">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-bold text-sm text-[#05070f] bg-gradient-to-r from-[#d4af37] to-[#ff6b35]"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-bold text-xs sm:text-sm text-[#05070f] bg-gradient-to-r from-[#d4af37] to-[#ff6b35]"
               >
                 View Projects <ArrowRight className="w-4 h-4" />
               </a>
               <a
                 href={personal.resumePdfPath}
                 download="Kashish_Jaiswal_Resume.pdf"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm text-[#faf6ef] bg-white/5 border border-[#d4af37]/35"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-xs sm:text-sm text-[#faf6ef] bg-white/5 border border-[#d4af37]/35"
               >
                 <Download className="w-4 h-4" /> Download Resume
               </a>
             </div>
-            <div className="flex flex-wrap items-center gap-4">
+            <div className="flex flex-wrap items-center gap-2.5">
               <a
                 href={personal.github}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0b1124]/80 border border-white/10 text-sm text-[#faf6ef]"
+                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#0b1124]/80 border border-white/10 text-xs sm:text-sm text-[#faf6ef]"
               >
                 <Code2 className="w-4 h-4 text-[#d4af37]" /> GitHub
               </a>
@@ -113,13 +111,13 @@ export default function App() {
                 href={personal.linkedin}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0b1124]/80 border border-white/10 text-sm text-[#faf6ef]"
+                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#0b1124]/80 border border-white/10 text-xs sm:text-sm text-[#faf6ef]"
               >
                 <Briefcase className="w-4 h-4 text-[#d4af37]" /> LinkedIn
               </a>
               <button
                 onClick={copyEmail}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0b1124]/80 border border-white/10 hover:border-[#d4af37] text-sm text-[#faf6ef] transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#0b1124]/80 border border-white/10 hover:border-[#d4af37] text-xs sm:text-sm text-[#faf6ef] transition-all cursor-pointer"
               >
                 {copied ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4 text-[#d4af37]" />}
                 {copied ? 'Email Copied!' : personal.email}
@@ -128,6 +126,7 @@ export default function App() {
           </motion.div>
         </div>
       </section>
+
 
       <AboutSkillsSection />
       <ProjectsContactSection onSelectProject={setSelectedProject} />

@@ -16,7 +16,7 @@ export default function AboutSkillsSection() {
 
   return (
     <>
-      <section id="about" className="reveal-section py-24 relative">
+      <section id="about" className="reveal-section py-12 lg:py-20 relative">
         <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-5 flex justify-center">
             <div className="relative group">
@@ -72,7 +72,7 @@ export default function AboutSkillsSection() {
         </div>
       </section>
 
-      <section id="education" className="reveal-section py-24 bg-[#0b1124]/40 border-y border-[#d4af37]/15">
+      <section id="education" className="reveal-section py-12 lg:py-20 bg-[#0b1124]/40 border-y border-[#d4af37]/15">
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-center mb-14">
             <p className="text-xs uppercase tracking-[0.25em] text-[#d4af37] font-bold mb-2">
@@ -111,7 +111,7 @@ export default function AboutSkillsSection() {
         </div>
       </section>
 
-      <section id="skills" className="reveal-section py-24">
+      <section id="skills" className="reveal-section py-12 lg:py-20">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-wrap items-end justify-between gap-4 mb-12">
             <div>

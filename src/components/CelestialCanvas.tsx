@@ -16,9 +16,8 @@ function SolarSystem({ isMobile }: { isMobile: boolean }) {
   const innerOrbit = useRef<THREE.Group>(null);
   const outerOrbit = useRef<THREE.Group>(null);
 
-  const scale = isMobile ? 0.45 : 1;
-const pos: [number, number, number] = isMobile ? [0, 1.75, -1.8] : [2.1, 0.05, 0];
-
+ const scale = isMobile ? 0.88 : 1;
+const pos: [number, number, number] = isMobile ? [0, 0, 0] : [2.1, 0.05, 0];
 
   useFrame((state, delta) => {
     const t = state.clock.getElapsedTime();
@@ -177,7 +176,8 @@ export default function CelestialCanvas() {
   );
 
   return (
-    <div className="absolute inset-0 z-0" aria-hidden="true">
+    <div className="relative w-full h-[310px] sm:h-[360px] lg:absolute lg:inset-0 lg:h-full z-0" aria-hidden="true">
+
       <Canvas
         dpr={[1, 2]}
         camera={{ position: [0, 0, 6.6], fov: 45 }}
