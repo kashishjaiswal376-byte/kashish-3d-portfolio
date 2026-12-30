@@ -16,8 +16,9 @@ function SolarSystem({ isMobile }: { isMobile: boolean }) {
   const innerOrbit = useRef<THREE.Group>(null);
   const outerOrbit = useRef<THREE.Group>(null);
 
-  const scale = isMobile ? 0.65 : 1;
-  const pos: [number, number, number] = isMobile ? [0, 0.9, -1] : [2.1, 0.05, 0];
+  const scale = isMobile ? 0.45 : 1;
+const pos: [number, number, number] = isMobile ? [0, 1.75, -1.8] : [2.1, 0.05, 0];
+
 
   useFrame((state, delta) => {
     const t = state.clock.getElapsedTime();

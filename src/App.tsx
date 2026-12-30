@@ -73,7 +73,8 @@ export default function App() {
             initial={{ opacity: 0, y: 32 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9 }}
-            className="max-w-2xl"
+                    className="max-w-2xl mt-36 lg:mt-0 bg-[#05070f]/80 lg:bg-transparent backdrop-blur-md lg:backdrop-blur-none p-5 sm:p-6 lg:p-0 rounded-3xl border border-[#d4af37]/25 lg:border-none shadow-2xl lg:shadow-none"
+
           >
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/35 text-[#f3d27a] text-xs font-semibold mb-5">
               <Orbit className="w-4 h-4" /> IGDTUW • B.Tech ECE with Artificial Intelligence
